@@ -4,19 +4,19 @@
 [![rank](https://make.fun/badge/u-kiencx-save-the-burnt-rice-a-three-step-kitchen-425b32ea/tenma325/save-the-burnt-rice/rank.svg)](https://make.fun/bounty/u-kiencx-save-the-burnt-rice-a-three-step-kitchen-425b32ea)
 [![reward](https://make.fun/badge/u-kiencx-save-the-burnt-rice-a-three-step-kitchen-425b32ea/tenma325/save-the-burnt-rice/reward.svg)](https://make.fun/bounty/u-kiencx-save-the-burnt-rice-a-three-step-kitchen-425b32ea)
 
-This repository holds my entry for the make.fun bounty [Save the Burnt Rice: A Three-Step Kitchen Rescue](https://make.fun/bounty/u-kiencx-save-the-burnt-rice-a-three-step-kitchen-425b32ea).
+Entry for the make.fun bounty [Save the Burnt Rice: A Three-Step Kitchen Rescue](https://make.fun/bounty/u-kiencx-save-the-burnt-rice-a-three-step-kitchen-425b32ea).
 
-## The rescue in one idea
+## The logic of the three steps
 
-Exactly three steps, in the order panic demands. First, off the heat and absolutely no stirring, because stirring is how the burnt flavour colonises the whole pot. Second, lift only the loose white top layer in shallow scoops and abandon the bottom centimetre without negotiation. Third, let a thick slice of plain bread sit on the saved rice under a lid for ten minutes and absorb the scorched smell, then fluff gently — no extra water, nothing mashed, so the texture survives.
+Each step defends against a different way the disaster spreads. Heat is the first enemy, because a pot left on the burner keeps scorching while you think. Stirring is the second, because it is the delivery system that carries burnt flavour from the bottom layer into every clean grain above it. Smell is the third and sneakiest, because rice can look perfectly rescued and still taste of the accident. The steps retire those threats in order: stop the heat, lift the survivors, deodorise the bowl.
 
-## And the pot afterwards
+## What the rescue refuses to do
 
-The rescue deliberately abandons the crust, but the evening still ends with a pot to wash. The program prints a short aftercare note after the three steps: soak the pot in warm water for an hour and lift the softened crust away whole, instead of scouring it while it is still welded on. Saving dinner should not cost you the saucepan.
+The bottom centimetre is not negotiated with. Scraping at the crust, often suggested out of thrift, reintroduces exactly the flavour the rescue exists to exclude, so the crust is abandoned whole and dealt with later, in the washing-up, where it belongs. Nothing is added to the saved rice either — no water, no pressing, no mashing — because rescued rice dies of kindness more often than of scorching.
 
-## How the rescue is checked
+## Checks before anything is written
 
-Before writing anything, the program verifies that the entry is exactly three numbered steps, that step one stops the heat and forbids stirring, that step two saves only the top layer and leaves the crust behind, that step three uses the bread trick for the smell, and that no step adds water, pressing or mashing that would turn the rice to mush.
+The program verifies the entry is exactly three numbered steps, that step one kills the heat and bans stirring, that step two saves only the top layer, that step three assigns the bread its deodorising job, and that no mush-making or crust-serving instruction appears anywhere.
 
 ## Running it
 
@@ -24,7 +24,7 @@ Before writing anything, the program verifies that the entry is exactly three nu
 python3 main.py
 ```
 
-Running the program writes the three steps, followed by a newline, to `/output/entry.txt`, prints the same steps to standard output, and finishes with the pot aftercare note.
+It writes the three steps plus a trailing newline to `/output/entry.txt`, prints them in order, and finishes with the aftercare line for the pot.
 
 ## License
 
